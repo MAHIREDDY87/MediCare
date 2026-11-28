@@ -14,8 +14,8 @@ const port = 4000;
 
 // Allowed frontend origins
 const allowedOrigins = [
-  "http://localhost:5173",
-  "http://localhost:5174",
+  "https://medicare-frontend-0tjh.onrender.com",
+  "https://medicare-admin-1azi.onrender.com",
 ];
 
 // CORS Middleware
