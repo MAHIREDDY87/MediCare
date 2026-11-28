@@ -33,7 +33,7 @@ const services = [
     {
       Icon: FaFacebook,
       name: "Facebook",
-      href: "https://www.facebook.com/people/Hexagon-Digital-Services/61567156598660/",
+      href: "https://www.facebook.com/share/1LbRujf5fD/",
       color: "#1877F2",
     },
     {
@@ -45,19 +45,19 @@ const services = [
     {
       Icon: FaInstagram,
       name: "Instagram",
-      href: "https://instagram.com/hexagondigitalservices",
+      href: "https://instagram.com/mupparaju.harshini",
       color: "#E4405F",
     },
     {
       Icon: FaLinkedin,
       name: "LinkedIn",
-      href: "https://www.linkedin.com/company/hexagondigtial-services/",
+      href: "https://www.linkedin.com/in/mahendra-reddy-gayam-0715a135b/",
       color: "#0A66C2",
     },
     {
       Icon: FaYoutube,
       name: "YouTube",
-      href: "https://youtube.com/@hexagondigitalservices",
+      href: "https://youtube.com/@harshiniharshini8497",
       color: "#FF0000",
     },
   ];

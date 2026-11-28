@@ -48,7 +48,7 @@ function normalizeService(doc) {
     };
 }
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-83a3.onrender.com";
 
 const ServiceDashboard = ({ services: servicesProp = null }) => {
 

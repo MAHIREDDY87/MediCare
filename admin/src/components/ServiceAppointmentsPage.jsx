@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react'
 import { serviceAppointmentsStyles } from '../assets/dummyStyles';
 import { CheckCircle, Loader2, SearchIcon, XCircle, XIcon } from 'lucide-react';
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-83a3.onrender.com";
 
 //HELPER FUNCTIONS.
 

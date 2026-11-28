@@ -4,7 +4,7 @@ import { AlertTriangle, Calendar, CheckCircle, Clock, Image,Plus,Trash2,XCircle 
 import { useParams } from "react-router-dom";
 const AddService = () => {
      const { serviceId } = useParams();
-    const API_BASE = "http://localhost:4000";
+    const API_BASE = "https://medicare-backend-83a3.onrender.com";
     const fileRef = useRef(null);
     const [imagePreview, setImagePreview] = useState(null);
     const [imageFile, setImageFile] = useState(null);

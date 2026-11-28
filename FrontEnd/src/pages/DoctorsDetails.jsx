@@ -22,7 +22,7 @@ import "react-toastify/dist/ReactToastify.css";
 import { doctorDetailStyles } from "../assets/dummyStyles";
 import { useAuth, useUser } from "@clerk/react";
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-83a3.onrender.com";
 
 //this functon will parse date into an object
 function getScheduleDates(schedule) {

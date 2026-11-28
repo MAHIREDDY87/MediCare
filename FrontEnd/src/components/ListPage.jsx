@@ -3,7 +3,7 @@ import { listPageStyles } from '../assets/dummyStyles';
 import { useParams } from 'react-router-dom';
 import { Calendar, Phone, Search } from 'lucide-react';
 
-const API_BASE = "http://localhost:4000";
+const API_BASE = "https://medicare-backend-83a3.onrender.com";
 
 //helper function similar to DashBoard page.
 function parseDateTime(date, time) {

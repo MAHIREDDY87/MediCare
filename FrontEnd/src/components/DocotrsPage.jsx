@@ -3,10 +3,10 @@ import { doctorsPageStyles } from '../assets/dummyStyles';
 import { ChevronRight, CircleChevronDown, CircleChevronUp, Medal, MousePointer2Off, Search, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-const API_BASE="http://localhost:4000";
+const API_BASE="https://medicare-backend-83a3.onrender.com";
 const DocotrsPage = () => {
 
-    // const API_BASE="http://localhost:4000";
+    // const API_BASE="https://medicare-backend-83a3.onrender.com";
     const [allDoctors, setAllDoctors] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState("");
